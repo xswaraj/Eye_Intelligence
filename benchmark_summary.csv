@@ -1,0 +1,13 @@
+Condition,Placement,Lighting,Eyewear,Samples,Mean_Err_px,Median_Err_px,Mean_Err_deg,Std_Err_deg,Latency_ms
+top_dark_noglasses,top,dark,noglasses,50,151.2,126.8,2.82,1.92,325.7
+bottom_dark_noglasses,bottom,dark,noglasses,51,155.5,125.0,2.9,2.03,325.3
+center_bright_noglasses,center,bright,noglasses,83,156.2,136.5,2.92,1.77,194.0
+bottom_bright_noglasses,bottom,bright,noglasses,83,158.0,117.1,2.95,2.2,193.1
+top_bright_noglasses,top,bright,noglasses,85,171.4,147.7,3.2,2.21,193.1
+center_bright_glasses,center,bright,glasses,78,173.9,166.3,3.25,1.85,203.5
+center_dark_noglasses,center,dark,noglasses,51,173.8,176.5,3.25,1.66,324.1
+bottom_bright_glasses,bottom,bright,glasses,85,175.9,167.8,3.29,1.71,192.1
+bottom_dark_glasses,bottom,dark,glasses,50,190.2,171.9,3.55,1.8,324.5
+center_dark_glasses,center,dark,glasses,83,193.0,174.2,3.59,2.6,193.2
+top_bright_glasses,top,bright,glasses,76,211.8,169.5,3.94,3.1,212.6
+top_dark_glasses,top,dark,glasses,83,211.5,185.3,3.94,2.16,190.2
