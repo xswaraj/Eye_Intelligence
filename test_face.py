@@ -19,7 +19,7 @@ options = vision.FaceLandmarkerOptions(
     num_faces=1
 )
 
-cap = cv2.VideoCapture(2)
+cap = cv2.VideoCapture(3, cv2.CAP_DSHOW)
 cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
 cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
 last_ts = -1

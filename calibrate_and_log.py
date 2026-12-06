@@ -69,7 +69,7 @@ cv2.setWindowProperty(win_name, cv2.WND_PROP_FULLSCREEN, cv2.WINDOW_FULLSCREEN)
 
 records = []
 last_ts = -1
-SETTLE_SEC = 1.0   # Time to move your eyes to the new bubble
+SETTLE_SEC = 1.0   # Time to move eyes to the new bubble
 RECORD_SEC = 2.0   # Time to record gaze on that bubble
 
 with vision.FaceLandmarker.create_from_options(options) as landmarker:
