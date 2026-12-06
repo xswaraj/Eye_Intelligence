@@ -22,3 +22,9 @@ sessions/
 *.safetensors
 *.avi
 __pycache__/
+
+venv/
+sessions/
+*.safetensors
+*.avi
+__pycache__/
