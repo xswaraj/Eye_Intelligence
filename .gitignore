@@ -28,3 +28,4 @@ sessions/
 *.safetensors
 *.avi
 __pycache__/
+sessions_archive/

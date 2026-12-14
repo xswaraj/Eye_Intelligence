@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Top_Left_Ticker",
+    "x": 115,
+    "y": 96,
+    "w": 422,
+    "h": 192
+  },
+  {
+    "id": 2,
+    "name": "Top_Right_Indices",
+    "x": 1344,
+    "y": 96,
+    "w": 422,
+    "h": 192
+  },
+  {
+    "id": 3,
+    "name": "Center_Summary",
+    "x": 729,
+    "y": 491,
+    "w": 460,
+    "h": 192
+  },
+  {
+    "id": 4,
+    "name": "Bottom_Left_Chart",
+    "x": 153,
+    "y": 864,
+    "w": 460,
+    "h": 216
+  },
+  {
+    "id": 5,
+    "name": "Bottom_Right_Table",
+    "x": 1305,
+    "y": 864,
+    "w": 460,
+    "h": 216
+  }
+]

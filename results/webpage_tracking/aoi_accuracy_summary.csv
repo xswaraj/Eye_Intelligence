@@ -1,0 +1,7 @@
+aoi_id,aoi_name,frames,hit_rate_pct
+1,Top_Left_Ticker,54,61.11
+2,Top_Right_Indices,57,82.46
+3,Center_Summary,56,82.14
+4,Bottom_Left_Chart,56,92.86
+5,Bottom_Right_Table,56,75.0
+ALL,OVERALL,279,78.85

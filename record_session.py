@@ -6,7 +6,7 @@ import numpy as np
 
 # Display & Camera Config (16:10 + HP w100)
 SCREEN_W, SCREEN_H = 1920, 1200
-CAM_INDEX = 1
+CAM_INDEX = 0
 REQ_W, REQ_H = 1280, 720
 TARGET_FPS = 30
 
@@ -31,11 +31,23 @@ def build_canvas(dot_xy, label, progress_text, color=(0, 255, 0)):
 
 
 def open_hd_camera(idx):
-    cap = cv2.VideoCapture(idx, cv2.CAP_DSHOW)
+    cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
     cap.set(cv2.CAP_PROP_FRAME_WIDTH, REQ_W)
     cap.set(cv2.CAP_PROP_FRAME_HEIGHT, REQ_H)
     cap.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*"MJPG"))
     cap.set(cv2.CAP_PROP_FPS, TARGET_FPS)
+    while True:
+        _r, _f = cap.read()
+        if _r and _f is not None:
+            _v = cv2.flip(_f, 1)
+            cv2.putText(_v, 'CHECK FRAMING & LIGHTING - Press SPACE to start', (20, 40), cv2.FONT_HERSHEY_SIMPLEX, 0.65, (0, 255, 0), 2)
+            cv2.imshow('Webcam Preview', _v)
+        _k = cv2.waitKey(1) & 0xFF
+        if _k in (32, 13):
+            cv2.destroyWindow('Webcam Preview')
+            break
+        elif _k in (27, ord('q')):
+            cap.release(); cv2.destroyAllWindows(); raise SystemExit('Cancelled')
     return cap
 
 
