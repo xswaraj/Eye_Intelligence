@@ -29,3 +29,7 @@ sessions/
 *.avi
 __pycache__/
 sessions_archive/
+
+*.onnx
+
+*.onnx
